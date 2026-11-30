@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>City Hospital Bahawalpur — University Chowk Road</title>
+<meta name="description" content="City Hospital is a private general hospital on University Chowk Road, Bahawalpur Cantt — general surgery, outpatient care, paediatrics and urology, with a 24-hour emergency department.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F6F1E7;
+    --paper-2:#EFE8D8;
+    --ink:#1C2B33;
+    --petrol:#16324F;
+    --petrol-dark:#0E2236;
+    --terra:#C05B2B;
+    --sage:#6B7A72;
+    --line:#DCD2BE;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Public Sans',system-ui,-apple-system,sans-serif;
+    font-size:17px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%}
+  .warm{filter:sepia(.22) saturate(.9) contrast(1.02)}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+  .serif{font-family:'Newsreader',Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.01em}
+  .strip{background:var(--petrol);color:#F6F1E7;font-size:14px}
+  .strip .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+  .strip a{font-weight:600;text-decoration:none;border-bottom:1px solid rgba(246,241,231,.5)}
+  .strip .dot{color:var(--terra)}
+  header{border-bottom:1px solid var(--line)}
+  .masthead{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding-top:26px;padding-bottom:24px;flex-wrap:wrap}
+  .brand{text-decoration:none}
+  .brand .name{font-family:'Newsreader',Georgia,serif;font-size:40px;font-weight:600;line-height:1;color:var(--petrol)}
+  .brand .place{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-top:6px}
+  .mast-actions{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{
+    display:inline-block;background:var(--terra);color:#fff;text-decoration:none;
+    font-weight:600;font-size:15px;padding:12px 20px;border:1px solid var(--terra);
+  }
+  .btn:hover{background:#A84E24;border-color:#A84E24}
+  .btn.outline{background:transparent;color:var(--petrol);border-color:var(--petrol)}
+  .btn.outline:hover{background:var(--petrol);color:var(--paper)}
+  .hero{padding:56px 0 0}
+  .eyebrow{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--terra)}
+  .eyebrow::after{content:"";display:block;width:52px;height:2px;background:var(--terra);margin-top:12px}
+  h1{font-size:clamp(38px,5.4vw,62px);color:var(--petrol);margin:20px 0 18px;max-width:20ch}
+  h1 em{font-style:italic;color:var(--terra)}
+  .hero p.lede{font-size:19px;max-width:62ch;color:#33454F}
+  .hero-cta{display:flex;gap:12px;margin:28px 0 14px;flex-wrap:wrap}
+  .rating{font-size:14px;color:var(--sage);padding-bottom:36px}
+  .rating strong{color:var(--ink)}
+  .hero-photo{border-top:1px solid var(--line)}
+  .hero-photo img{width:100%;height:440px;object-fit:cover}
+  section{padding:64px 0}
+  .kicker{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);margin-bottom:12px}
+  h2{font-size:clamp(30px,3.8vw,44px);color:var(--petrol);margin-bottom:10px}
+  .section-note{color:#33454F;max-width:60ch;margin-bottom:34px}
+  .services-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:start}
+  .ledger{list-style:none;border-top:1px solid var(--line)}
+  .ledger li{
+    display:grid;grid-template-columns:1fr 1.1fr;gap:20px;
+    padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline;
+  }
+  .ledger .svc{font-family:'Newsreader',Georgia,serif;font-size:22px;font-weight:600;color:var(--petrol)}
+  .ledger .svc small{display:block;font-family:'Public Sans',sans-serif;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin-top:3px}
+  .ledger p{font-size:15px;color:#33454F}
+  .services-photo img{width:100%;height:100%;min-height:380px;object-fit:cover;border:1px solid var(--line)}
+  .services-photo figcaption{font-size:13px;color:var(--sage);margin-top:10px}
+  .emergency{background:var(--petrol);color:var(--paper);padding:0}
+  .emergency .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;align-items:stretch;padding-left:0;padding-right:0;max-width:1120px}
+  .emergency img{width:100%;height:100%;min-height:300px;object-fit:cover}
+  .emergency-copy{padding:56px 28px 56px 48px}
+  .emergency-copy .kicker{color:#E8A87C}
+  .emergency-copy h2{color:var(--paper)}
+  .emergency-copy p{color:#D8DEDD;max-width:46ch;margin-bottom:24px}
+  .emergency-copy .bignum{font-family:'Newsreader',Georgia,serif;font-size:clamp(34px,4vw,48px);font-weight:600;line-height:1.1;display:block;margin-bottom:6px}
+  .emergency-copy .bignum a{text-decoration:none}
+  .emergency-copy .btn{margin-top:18px}
+  .doctors{max-width:720px}
+  .doctor-list{list-style:none;border-top:1px solid var(--line)}
+  .doctor-list li{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .doctor-list .dname{font-family:'Newsreader',Georgia,serif;font-size:21px;font-weight:600;color:var(--petrol)}
+  .doctor-list .dept{font-size:14px;color:var(--sage);align-self:center}
+  .ward-strip{padding:0}
+  .ward-strip img{width:100%;height:340px;object-fit:cover}
+  .visit-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+  .map-frame{border:1px solid var(--line);background:var(--paper-2)}
+  .map-frame iframe{display:block;width:100%;height:420px;border:0}
+  .visit-info h2{margin-bottom:16px}
+  .fact{padding:16px 0;border-top:1px solid var(--line)}
+  .fact:last-of-type{border-bottom:1px solid var(--line)}
+  .fact small{display:block;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin-bottom:4px}
+  .fact strong{font-size:18px;font-weight:600;color:var(--petrol)}
+  .fact span{display:block;color:#33454F}
+  .visit-info .btn{margin-top:26px}
+  .closing{border-top:1px solid var(--line);padding:52px 0;text-align:center}
+  .closing h2{margin-bottom:10px}
+  .closing p{color:#33454F;max-width:52ch;margin:0 auto 24px}
+  footer{border-top:1px solid var(--line);padding:30px 0 36px;font-size:14px;color:var(--sage)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer strong{color:var(--ink)}
+  @media (max-width:860px){
+    .services-grid{grid-template-columns:1fr;gap:32px}
+    .services-photo img{min-height:280px}
+    .emergency .wrap{grid-template-columns:1fr}
+    .emergency img{min-height:220px;height:220px}
+    .emergency-copy{padding:40px 28px}
+    .visit-grid{grid-template-columns:1fr;gap:32px}
+    .map-frame iframe{height:320px}
+    .hero-photo img{height:300px}
+    .ward-strip img{height:260px}
+  }
+  @media (max-width:640px){
+    body{font-size:16px}
+    .wrap{padding:0 18px}
+    .brand .name{font-size:30px}
+    .strip .wrap{justify-content:center;text-align:center}
+    .strip .loc{display:none}
+    section{padding:48px 0}
+    .hero{padding-top:40px}
+    .hero-cta .btn{flex:1 1 100%;text-align:center}
+    .mast-actions .btn{flex:1 1 100%;text-align:center}
+    .ledger li{grid-template-columns:1fr;gap:4px}
+    .emergency-copy .btn{width:100%;text-align:center}
+    .visit-info .btn{width:100%;text-align:center}
+  }
+</style>
+</head>
+<body>
+<div class="strip">
+  <div class="wrap">
+    <span><span class="dot">&#9679;</span>&nbsp; 24-hour emergency — call <a href="tel:+923338082787">0333 8082787</a></span>
+    <span class="loc">University Chowk Road, Bahawalpur Cantt</span>
+  </div>
+</div>
+<header>
+  <div class="wrap masthead">
+    <a class="brand" href="#">
+      <span class="name">City Hospital</span>
+      <span class="place">Bahawalpur &middot; Cantt</span>
+    </a>
+    <div class="mast-actions">
+      <a class="btn outline" href="tel:+923338082787">Call 0333 8082787</a>
+      <a class="btn" href="https://wa.me/923338082787?text=Assalam-o-Alaikum!%20City%20Hospital%20Bahawalpur%20ke%20baray%20mein%20maloomat%20chahiye.">WhatsApp</a>
+    </div>
+  </div>
+</header>
+<div class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Private general hospital &middot; University Chowk Road</p>
+    <h1 class="serif">A general hospital on University Chowk Road, <em>Bahawalpur Cantt.</em></h1>
+    <p class="lede">General surgery, outpatient care, paediatrics and urology — with a 24-hour emergency department, opposite S.E. College and near the General Post Office.</p>
+    <div class="hero-cta">
+      <a class="btn" href="tel:+923338082787">Call the hospital</a>
+      <a class="btn outline" href="https://wa.me/923338082787?text=Assalam-o-Alaikum!%20City%20Hospital%20Bahawalpur%20ke%20baray%20mein%20maloomat%20chahiye.">Message on WhatsApp</a>
+    </div>
+    <p class="rating">Rated <strong>3.6 out of 5</strong> from 45 Google reviews</p>
+  </div>
+  <div class="hero-photo">
+    <img class="warm" src="https://images.pexels.com/photos/127873/pexels-photo-127873.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="A bright hospital corridor">
+  </div>
+</div>
+<section>
+  <div class="wrap">
+    <p class="kicker">What the hospital does</p>
+    <h2 class="serif">Care under one roof</h2>
+    <p class="section-note">Five departments, one address on University Chowk Road. Come in for a consultation, or call first and ask.</p>
+    <div class="services-grid">
+      <ul class="ledger">
+        <li>
+          <div class="svc">24-hour emergency<small>Day &amp; night</small></div>
+          <p>Open day and night for urgent care — call first if you can, or come straight to the hospital.</p>
+        </li>
+        <li>
+          <div class="svc">Outpatient department<small>OPD</small></div>
+          <p>Walk-in consultations with the hospital&rsquo;s doctors during clinic hours.</p>
+        </li>
+        <li>
+          <div class="svc">General surgery<small>Operative care</small></div>
+          <p>General surgical care at the hospital, with inpatient beds for recovery.</p>
+        </li>
+        <li>
+          <div class="svc">Paediatrics<small>Children</small></div>
+          <p>Care for children, led by Dr Akram Bhutta, the hospital&rsquo;s paediatrician.</p>
+        </li>
+        <li>
+          <div class="svc">Urology<small>Urinary care</small></div>
+          <p>Care for urinary and kidney-related problems.</p>
+        </li>
+      </ul>
+      <figure class="services-photo">
+        <img class="warm" src="https://images.pexels.com/photos/4021775/pexels-photo-4021775.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A doctor in scrubs with a stethoscope" loading="lazy">
+        <figcaption>The hospital&rsquo;s doctors see patients in the outpatient department.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<div class="emergency">
+  <div class="wrap">
+    <img class="warm" src="https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Emergency entrance of a hospital" loading="lazy">
+    <div class="emergency-copy">
+      <p class="kicker">Emergency</p>
+      <h2 class="serif">Urgent? Call now.</h2>
+      <p>The emergency department is open 24 hours. In an emergency, call the hospital directly — or message on WhatsApp and the staff will guide you.</p>
+      <span class="bignum"><a href="tel:+923338082787">0333 8082787</a></span>
+      <a class="btn" href="https://wa.me/923338082787?text=Assalam-o-Alaikum!%20Emergency%20hai%2C%20madad%20chahiye.">WhatsApp the hospital</a>
+    </div>
+  </div>
+</div>
+<section>
+  <div class="wrap doctors">
+    <p class="kicker">Doctors at the hospital</p>
+    <h2 class="serif">Who you will meet</h2>
+    <p class="section-note">The doctors named here practise at City Hospital, Bahawalpur.</p>
+    <ul class="doctor-list">
+      <li><span class="dname">Dr Akram Bhutta</span><span class="dept">Paediatrics</span></li>
+      <li><span class="dname">Dr Muhammad Waqas</span><span class="dept">City Hospital</span></li>
+      <li><span class="dname">Dr Rauf Azam</span><span class="dept">City Hospital</span></li>
+      <li><span class="dname">Asst. Prof. Dr Sarfraz Patafi</span><span class="dept">City Hospital</span></li>
+    </ul>
+  </div>
+</section>
+<div class="ward-strip">
+  <img class="warm" src="https://images.pexels.com/photos/236380/pexels-photo-236380.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="A hospital ward with beds" loading="lazy">
+</div>
+<section id="visit">
+  <div class="wrap">
+    <div class="visit-grid">
+      <div class="map-frame">
+        <iframe title="Map — City Hospital, University Chowk Road, Bahawalpur Cantt" src="https://www.google.com/maps?q=City%20Hospital%2C%20University%20Chowk%20Road%2C%20Bahawalpur%20Cantt%2C%20Bahawalpur&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <div class="visit-info">
+        <h2 class="serif">Visit the hospital</h2>
+        <div class="fact">
+          <small>Address</small>
+          <strong>University Chowk Road</strong>
+          <span>Near General Post Office, opposite S.E. College, Bahawalpur Cantt</span>
+        </div>
+        <div class="fact">
+          <small>Emergency</small>
+          <strong>Open 24 hours</strong>
+          <span>Day and night, every day</span>
+        </div>
+        <div class="fact">
+          <small>Phone / WhatsApp</small>
+          <strong><a href="tel:+923338082787">0333 8082787</a></strong>
+          <span>Call or message for appointments and information</span>
+        </div>
+        <a class="btn" href="https://wa.me/923338082787?text=Assalam-o-Alaikum!%20City%20Hospital%20Bahawalpur%20ke%20baray%20mein%20maloomat%20chahiye.">Message on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="closing">
+  <div class="wrap">
+    <h2 class="serif">Questions? Just ask.</h2>
+    <p>Message the hospital on WhatsApp for appointments, timings, or directions — the staff will reply.</p>
+    <a class="btn" href="https://wa.me/923338082787?text=Assalam-o-Alaikum!%20City%20Hospital%20Bahawalpur%20ke%20baray%20mein%20maloomat%20chahiye.">Message on WhatsApp</a>
+  </div>
+</div>
+<footer>
+  <div class="wrap">
+    <div><strong>City Hospital, Bahawalpur</strong><br>University Chowk Road, near General Post Office, Bahawalpur Cantt &middot; 0333 8082787</div>
+    <div>Demo website by KohWeb<br>This is a free demo website made for City Hospital, Bahawalpur.</div>
+  </div>
+</footer>
+</body>
+</html>
